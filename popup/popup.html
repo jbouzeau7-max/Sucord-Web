@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sucord</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <span class="dot"></span>
+        <h1>Sucord</h1>
+      </div>
+      <span class="version" id="version">v0.1.0</span>
+    </header>
+
+    <main>
+      <div class="setting">
+        <div class="setting-info">
+          <label for="enabled">Activer Sucord</label>
+          <p>Active ou désactive complètement l'extension</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="enabled" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting">
+        <div class="setting-info">
+          <label for="showIndicator">Indicateur visuel</label>
+          <p>Affiche le badge "Sucord" en bas à droite</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="showIndicator" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting">
+        <div class="setting-info">
+          <label for="blockTracking">Bloquer le tracking</label>
+          <p>Réduit l'envoi de données analytics à Discord</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="blockTracking" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </main>
+
+    <footer>
+      <a href="https://github.com/jbouzeau7-max/Sucord-Web" target="_blank" rel="noopener">
+        GitHub
+      </a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
